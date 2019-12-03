@@ -18,7 +18,7 @@
 **또한 모든 Api를 직접 다 구현해야하는 불편함.**
 
 **그래서 c#로 개발플랫폼 변경 하도록 결정**
-
+`
 class TestQOAuthHttpServerReplyHandler : public QOAuthHttpServerReplyHandler
 {
 	Q_OBJECT
@@ -94,4 +94,4 @@ private:
 	QOAuth2AuthorizationCodeFlow * google;
 };
 
-
+`
