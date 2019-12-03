@@ -5,6 +5,6 @@
 비동기 동작으로 만들어야 한다. [링크](https://foxlearn.com/windows-forms/copy-file-with-progress-bar-in-csharp-358.html)
 위 코드를 참고하여, 구현 완료함!!
 
-2. 구글드라이브 업로드 
+2. 구글드라이브 업로드 [링크](https://developers.google.com/api-client-library/dotnet/guide/media_upload)
 
 
