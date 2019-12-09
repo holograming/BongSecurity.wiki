@@ -8,3 +8,6 @@
 
 [링크](https://blog.kgoon.net/4)
 
+## Icon 파일 추가
+- json 파일 추가 기능
+- 파일 불러오기 / 폴더 불러오기 추가
